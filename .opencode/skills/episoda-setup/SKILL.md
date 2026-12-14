@@ -32,9 +32,10 @@ Use this skill whenever the user asks to configure, initialize, or personalize `
    Confirm both commands succeed:
    ```bash
    python3 -m episoda status --dir .episoda --json
-   python3 -m episoda recall "語言偏好 溝通風格" --dir .episoda --json
+   python3 -m episoda recall "<keywords matching the user's language/rules>" --dir .episoda --json
    ```
 
 4. **Record Optional Additional Memories & Respond**:
-   - Use `python3 -m episoda remember --dir .episoda --title "..." --body "..." --anchors "..."` to save any extra project context the user shared.
+   - **Routine schedules / daily notes** (decay naturally toward `0.35` at read time): save directly with `python3 -m episoda remember --dir .episoda --title "..." --body "..." --anchors "..."`.
+   - **Long-term allergies, safety boundaries, or core principles** (decay fixed at `1.0`): always pass `--protected` (or include `protected` in `--tags`, e.g. `--protected --tags "safety,boundaries"`).
    - Respond to the user in the **exact requested language and tone** (e.g., direct Mandarin with zero flattery), reporting the initialized `.episoda/` paths, stored protected Episode ID, and recall check result.

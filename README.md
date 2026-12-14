@@ -57,6 +57,9 @@ flowchart TD
 
 ## Quickstart
 
+**Prerequisites**: Python 3.10+ with zero external core dependencies (stdlib + SQLite FTS5 only).
+Run commands directly from the repository root (`python3 -m episoda ...`), or optionally install editable with `pip install -e .`.
+
 ### 1. Run Offline Examples (Zero API Key)
 
 Episoda ships with four self-contained offline examples in [`examples/`](examples/README.md):
@@ -115,7 +118,7 @@ ep = stance.remember(
     anchors=("SQLite", "FTS5", "architecture"),
     narrative_summary="Selected SQLite FTS5 for local hybrid recall.",
     subjective_thought="Zero external DB dependencies keeps setup reliable.",
-    situation_class="工作",
+    situation_class="工作",  # canonical situation class ("work")
 )
 stance.review_episode(ep.id, "approved", note="Confirmed", reviewer="owner")
 
