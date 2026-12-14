@@ -1,6 +1,6 @@
 # Episoda Examples
 
-**English** | [繁體中文](README.zh-TW.md) | [日本語](README.ja.md) | [Español](README.es.md) | [Русский](README.ru.md)
+**English** | [繁體中文](README.zh-TW.md) | [简体中文](README.zh-CN.md) | [日本語](README.ja.md) | [Español](README.es.md) | [Русский](README.ru.md)
 
 All examples run completely offline with zero external API keys, using `:memory:` or auto-cleaned temporary SQLite databases.
 

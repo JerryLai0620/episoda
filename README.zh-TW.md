@@ -1,6 +1,6 @@
 # Episoda
 
-[English](README.md) | **繁體中文** | [日本語](README.ja.md) | [Español](README.es.md) | [Русский](README.ru.md)
+[English](README.md) | **繁體中文** | [简体中文](README.zh-CN.md) | [日本語](README.ja.md) | [Español](README.es.md) | [Русский](README.ru.md)
 
 **專為 AI Agent 與夥伴系統打造的受治理 Episode 原生記憶引擎。**
 

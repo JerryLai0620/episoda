@@ -1,6 +1,6 @@
 # Episoda
 
-[English](README.md) | [繁體中文](README.zh-TW.md) | **日本語** | [Español](README.es.md) | [Русский](README.ru.md)
+[English](README.md) | [繁體中文](README.zh-TW.md) | [简体中文](README.zh-CN.md) | **日本語** | [Español](README.es.md) | [Русский](README.ru.md)
 
 **AI エージェントおよびコンパニオンのための、統制された Episode ネイティブ・メモリエンジン。**
 

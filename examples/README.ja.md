@@ -1,6 +1,6 @@
 # Episoda サンプル集
 
-[English](README.md) | [繁體中文](README.zh-TW.md) | **日本語** | [Español](README.es.md) | [Русский](README.ru.md)
+[English](README.md) | [繁體中文](README.zh-TW.md) | [简体中文](README.zh-CN.md) | **日本語** | [Español](README.es.md) | [Русский](README.ru.md)
 
 すべてのサンプルは外部 API キーなしで完全にオフライン実行でき、`:memory:` または実行後に自動削除される一時 SQLite データベースを使用します。
 

@@ -1,6 +1,6 @@
 # Episoda
 
-[English](README.md) | [繁體中文](README.zh-TW.md) | [日本語](README.ja.md) | **Español** | [Русский](README.ru.md)
+[English](README.md) | [繁體中文](README.zh-TW.md) | [简体中文](README.zh-CN.md) | [日本語](README.ja.md) | **Español** | [Русский](README.ru.md)
 
 **Un motor de memoria gobernado y nativo por episodios para agentes de IA y acompañantes digitales.**
 

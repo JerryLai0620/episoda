@@ -1,6 +1,6 @@
 # Episoda 範例集
 
-[English](README.md) | **繁體中文** | [日本語](README.ja.md) | [Español](README.es.md) | [Русский](README.ru.md)
+[English](README.md) | **繁體中文** | [简体中文](README.zh-CN.md) | [日本語](README.ja.md) | [Español](README.es.md) | [Русский](README.ru.md)
 
 所有範例皆可在無任何外部 API 金鑰的狀況下完全離線執行，使用 `:memory:` 或執行後自動清理的暫存 SQLite 資料庫。
 

@@ -1,6 +1,6 @@
 # Episoda
 
-[English](README.md) | [繁體中文](README.zh-TW.md) | [日本語](README.ja.md) | [Español](README.es.md) | **Русский**
+[English](README.md) | [繁體中文](README.zh-TW.md) | [简体中文](README.zh-CN.md) | [日本語](README.ja.md) | [Español](README.es.md) | **Русский**
 
 **Управляемый эпизодно-ориентированный движок памяти для ИИ-агентов и компаньонов.**
 
