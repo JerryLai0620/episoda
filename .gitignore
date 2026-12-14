@@ -1,0 +1,33 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+htmlcov/
+coverage.xml
+
+# Local runtime state
+.env
+.env.*
+.episoda/
+config.local.json
+data/
+logs/
+tmp/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.write.lock
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
