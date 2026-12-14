@@ -1,5 +1,7 @@
 # Episoda
 
+**English** | [繁體中文](README.zh-TW.md) | [日本語](README.ja.md) | [Español](README.es.md) | [Русский](README.ru.md)
+
 **A governed, episode-native memory engine for AI agents and companions.**
 
 Episoda stores subjective **Episodes**—not raw chat logs—inside an append-only SQLite ledger. Every memory write passes through a deterministic write gate and an orthogonal dual-axis Critic Gate, while retrieval combines parallel hybrid search with bounded read-time exponential decay and strict per-chat isolation.
